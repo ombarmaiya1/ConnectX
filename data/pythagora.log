@@ -1,0 +1,192 @@
+2026-01-01T04:39:27.158Z INFO Is remote: false
+2026-01-01T04:39:27.159Z INFO Starting Local. Installation path: undefined
+2026-01-01T04:39:27.160Z INFO [MainProvider] Creating new MainProvider instance...
+2026-01-01T04:39:27.162Z INFO [TabsManager] Code view listener set up at initialization
+2026-01-01T04:39:27.163Z INFO Installation path exists: c:\Users\ombar\OneDrive\Desktop\Connet_X\frontend
+2026-01-01T04:39:27.163Z INFO Initializing database with URL: file:C:\Users\ombar\AppData\Local\Temp\pythagora-temp\pythagora.db
+2026-01-01T04:39:27.167Z INFO Database file exists, skipping prisma generate/push for faster startup
+2026-01-01T04:39:27.182Z INFO Database initialized successfully
+2026-01-01T04:39:27.184Z INFO [Migration] Checking for database migration...
+2026-01-01T04:39:28.001Z INFO [Migration] No migration needed
+2026-01-01T04:39:31.990Z ERROR axios failed after all retries:
+Error: getaddrinfo ENOTFOUND api.pythagora.ai
+Stack: Error: getaddrinfo ENOTFOUND api.pythagora.ai
+	at AxiosError.from (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:857:14)
+	at RedirectableRequest.handleRequestError (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:3169:25)
+	at RedirectableRequest.emit (node:events:519:28)
+	at eventHandlers.<computed> (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\follow-redirects\index.js:49:24)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Axios.request (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:4258:41)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\services\authService.js:20:67
+	at async withRetry (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\utils\axios.js:22:20)
+	at async Object.refreshTokens (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\services\authService.js:20:26)
+	at async startTokenRefreshInterval (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:273:9)
+Extra context: {
+  "code": "ENOTFOUND",
+  "message": "getaddrinfo ENOTFOUND api.pythagora.ai"
+}
+2026-01-01T04:39:32.008Z ERROR Token refresh failed:
+Error: getaddrinfo ENOTFOUND api.pythagora.ai
+Stack: Error: getaddrinfo ENOTFOUND api.pythagora.ai
+	at AxiosError.from (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:857:14)
+	at RedirectableRequest.handleRequestError (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:3169:25)
+	at RedirectableRequest.emit (node:events:519:28)
+	at eventHandlers.<computed> (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\follow-redirects\index.js:49:24)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Axios.request (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:4258:41)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\services\authService.js:20:67
+	at async withRetry (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\utils\axios.js:22:20)
+	at async Object.refreshTokens (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\services\authService.js:20:26)
+	at async startTokenRefreshInterval (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:273:9)
+Extra context: {
+  "code": "ENOTFOUND",
+  "message": "getaddrinfo ENOTFOUND api.pythagora.ai"
+}
+2026-01-01T04:39:33.371Z INFO [TabsManager] First file opened, triggering split view
+2026-01-01T04:39:33.372Z INFO [MainProvider] First file opened, creating split view
+2026-01-01T04:44:36.163Z ERROR axios failed after all retries:
+Error: getaddrinfo ENOTFOUND api.pythagora.ai
+Stack: Error: getaddrinfo ENOTFOUND api.pythagora.ai
+	at AxiosError.from (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:857:14)
+	at RedirectableRequest.handleRequestError (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:3169:25)
+	at RedirectableRequest.emit (node:events:519:28)
+	at eventHandlers.<computed> (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\follow-redirects\index.js:49:24)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Axios.request (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:4258:41)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\services\authService.js:20:67
+	at async withRetry (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\utils\axios.js:22:20)
+	at async Object.refreshTokens (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\services\authService.js:20:26)
+	at async Timeout._onTimeout (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:279:13)
+Extra context: {
+  "code": "ENOTFOUND",
+  "message": "getaddrinfo ENOTFOUND api.pythagora.ai"
+}
+2026-01-01T04:44:36.174Z ERROR Token refresh failed:
+Error: getaddrinfo ENOTFOUND api.pythagora.ai
+Stack: Error: getaddrinfo ENOTFOUND api.pythagora.ai
+	at AxiosError.from (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:857:14)
+	at RedirectableRequest.handleRequestError (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:3169:25)
+	at RedirectableRequest.emit (node:events:519:28)
+	at eventHandlers.<computed> (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\follow-redirects\index.js:49:24)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Axios.request (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:4258:41)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\services\authService.js:20:67
+	at async withRetry (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\utils\axios.js:22:20)
+	at async Object.refreshTokens (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\services\authService.js:20:26)
+	at async Timeout._onTimeout (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:279:13)
+Extra context: {
+  "code": "ENOTFOUND",
+  "message": "getaddrinfo ENOTFOUND api.pythagora.ai"
+}
+2026-01-01T04:45:57.046Z INFO Closing entire Pythagora extension...
+2026-01-01T04:45:57.065Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+	at new wU (file:///c:/Users/ombar/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:120470)
+	at l5.U (file:///c:/Users/ombar/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:125080)
+	at s.<computed>.n.charCodeAt.s.<computed> (file:///c:/Users/ombar/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:29:122574)
+	at cA.g (file:///c:/Users/ombar/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:41228)
+	at cA.executeCommand (file:///c:/Users/ombar/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:116:40732)
+	at Object.executeCommand (file:///c:/Users/ombar/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:212:102269)
+	at closeEntirePythagoraExtension (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:542:31)
+	at Object.deactivate (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:409:15)
+	at HX.eb (file:///c:/Users/ombar/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:11850)
+	at file:///c:/Users/ombar/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10000
+	at Array.map (<anonymous>)
+	at HX.$ (file:///c:/Users/ombar/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:9988)
+	at HX.terminate (file:///c:/Users/ombar/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:120:10231)
+	at yN.terminate (file:///c:/Users/ombar/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:122:914)
+	at Us (file:///c:/Users/ombar/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:404:11129)
+	at MessagePortMain.<anonymous> (file:///c:/Users/ombar/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:404:7604)
+	at MessagePortMain.emit (node:events:519:28)
+	at MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2949)
+	at Object.callbackTrampoline (node:internal/async_hooks:130:17)
+Extra context: {
+  "message": "Canceled"
+}
+2026-01-01T04:46:20.943Z INFO Is remote: false
+2026-01-01T04:46:20.944Z INFO Starting Local. Installation path: undefined
+2026-01-01T04:46:20.946Z INFO [MainProvider] Creating new MainProvider instance...
+2026-01-01T04:46:20.947Z INFO [TabsManager] Code view listener set up at initialization
+2026-01-01T04:46:20.948Z INFO Installation path exists: c:\Users\ombar\OneDrive\Desktop\Connet_X\frontend
+2026-01-01T04:46:20.949Z INFO Initializing database with URL: file:C:\Users\ombar\AppData\Local\Temp\pythagora-temp\pythagora.db
+2026-01-01T04:46:20.955Z INFO Database file exists, skipping prisma generate/push for faster startup
+2026-01-01T04:46:20.956Z INFO Database initialized successfully
+2026-01-01T04:46:20.957Z INFO [Migration] Checking for database migration...
+2026-01-01T04:46:21.069Z INFO [Migration] No migration needed
+2026-01-01T04:46:25.281Z ERROR axios failed after all retries:
+Error: getaddrinfo ENOTFOUND api.pythagora.ai
+Stack: Error: getaddrinfo ENOTFOUND api.pythagora.ai
+	at AxiosError.from (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:857:14)
+	at RedirectableRequest.handleRequestError (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:3169:25)
+	at RedirectableRequest.emit (node:events:519:28)
+	at eventHandlers.<computed> (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\follow-redirects\index.js:49:24)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Axios.request (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:4258:41)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\services\authService.js:20:67
+	at async withRetry (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\utils\axios.js:22:20)
+	at async Object.refreshTokens (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\services\authService.js:20:26)
+	at async startTokenRefreshInterval (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:273:9)
+Extra context: {
+  "code": "ENOTFOUND",
+  "message": "getaddrinfo ENOTFOUND api.pythagora.ai"
+}
+2026-01-01T04:46:25.307Z ERROR Token refresh failed:
+Error: getaddrinfo ENOTFOUND api.pythagora.ai
+Stack: Error: getaddrinfo ENOTFOUND api.pythagora.ai
+	at AxiosError.from (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:857:14)
+	at RedirectableRequest.handleRequestError (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:3169:25)
+	at RedirectableRequest.emit (node:events:519:28)
+	at eventHandlers.<computed> (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\follow-redirects\index.js:49:24)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Axios.request (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\axios\dist\node\axios.cjs:4258:41)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\services\authService.js:20:67
+	at async withRetry (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\utils\axios.js:22:20)
+	at async Object.refreshTokens (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\services\authService.js:20:26)
+	at async startTokenRefreshInterval (c:\Users\ombar\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:273:9)
+Extra context: {
+  "code": "ENOTFOUND",
+  "message": "getaddrinfo ENOTFOUND api.pythagora.ai"
+}
